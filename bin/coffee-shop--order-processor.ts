@@ -4,7 +4,7 @@ import * as cdk from 'aws-cdk-lib';
 import {StackProps} from "aws-cdk-lib";
 import {CoffeeShopOrderProcessorStack} from "../lib/coffee-shop--order-processor-stack";
 import {OndemandContractsSandbox} from "@ondemandenv/odmd-contracts-sandbox";
-import {OdmdEnverCdk} from "@ondemandenv/contracts-lib-base";
+import {OdmdEnverCdk} from "@ondemandenv.dev/contracts-lib-base";
 
 const app = new cdk.App();
 
